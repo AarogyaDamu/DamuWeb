@@ -1,4 +1,4 @@
-import React from 'react';
+﻿import React from 'react';
 import { SeoHead } from '../components/seo/SeoHead';
 import { Breadcrumbs } from '../components/ui/Breadcrumbs';
 import { FAQ_DATA, renderFormattedText } from '../components/sections/FaqSection';
@@ -30,7 +30,7 @@ export function FaqPage({ onNavigate }: SubPageProps) {
         {FAQ_DATA.map((faq, idx) => (
           <div key={idx} className="p-6 rounded-3xl bg-surface border border-foreground/10 space-y-3 shadow-subtle">
             <h2 className="font-serif text-lg font-bold text-foreground">{faq.q}</h2>
-            <div className="text-xs text-foreground-muted leading-relaxed space-y-2">
+            <div className="text-sm text-foreground-muted leading-relaxed space-y-3">
               {faq.a.split('\n\n').map((paragraph, pIdx) => (
                 <p key={pIdx}>
                   {renderFormattedText(paragraph)}
@@ -43,3 +43,4 @@ export function FaqPage({ onNavigate }: SubPageProps) {
     </div>
   );
 }
+

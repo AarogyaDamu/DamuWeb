@@ -1,4 +1,4 @@
-/** @type {import('tailwindcss').Config} */
+﻿/** @type {import('tailwindcss').Config} */
 export default {
   content: [
     "./index.html",
@@ -7,38 +7,40 @@ export default {
   theme: {
     extend: {
       colors: {
-        background: '#F7F6F3',
+        background: '#FFFFFF',
         surface: '#FFFFFF',
-        'surface-subtle': '#F0EEE9',
-        'surface-warm': '#EAE7E0',
-        'surface-dark': '#0F1012',
-        'surface-dark-card': '#181A1E',
-        'surface-dark-hover': '#1E2024',
-        foreground: '#0F1012',
-        'foreground-muted': '#5A5C63',
-        'foreground-subtle': '#9A9CA5',
+        mint: '#A7E6C3',
+        'light-mint': '#E6F8EF',
+        'surface-subtle': '#E6F8EF',
+        'surface-warm': '#E6F8EF',
+        'surface-dark': '#004D4D',
+        'surface-dark-card': '#0E7C7B',
+        'surface-dark-hover': '#0E7C7B',
+        foreground: '#004D4D',
+        'foreground-muted': '#315F5D',
+        'foreground-subtle': '#4E7471',
         accent: {
-          DEFAULT: '#C8533A',
-          hover: '#B84A32',
-          light: '#FBF0ED',
-          border: '#F0C9C0',
-          muted: 'rgba(200, 83, 58, 0.12)',
+          DEFAULT: '#0E7C7B',
+          hover: '#004D4D',
+          light: '#E6F8EF',
+          border: '#A7E6C3',
+          muted: 'rgba(14, 124, 123, 0.12)',
         },
         sage: {
-          DEFAULT: '#3E6B4E',
-          light: '#EBF2ED',
-          border: '#BDD0C4',
-          muted: 'rgba(62, 107, 78, 0.12)',
+          DEFAULT: '#0E7C7B',
+          light: '#E6F8EF',
+          border: '#A7E6C3',
+          muted: 'rgba(14, 124, 123, 0.12)',
         },
-        border: 'rgba(15, 16, 18, 0.08)',
-        'border-medium': 'rgba(15, 16, 18, 0.12)',
+        border: 'rgba(0, 77, 77, 0.10)',
+        'border-medium': 'rgba(0, 77, 77, 0.18)',
         'border-dark': 'rgba(255, 255, 255, 0.08)',
         'border-dark-medium': 'rgba(255, 255, 255, 0.12)',
       },
       fontFamily: {
-        serif: ['Newsreader', 'Georgia', 'serif'],
-        sans: ['"Plus Jakarta Sans"', '-apple-system', 'BlinkMacSystemFont', 'system-ui', 'sans-serif'],
-        mono: ['"JetBrains Mono"', '"Fira Code"', 'monospace'],
+        serif: ['Inter', 'system-ui', 'sans-serif'],
+        sans: ['Inter', 'system-ui', 'sans-serif'],
+        mono: ['Inter', 'system-ui', 'sans-serif'],
       },
       fontSize: {
         '2xs': ['0.65rem', { lineHeight: '1rem' }],
@@ -70,9 +72,9 @@ export default {
         'subtle': '0 1px 3px 0 rgba(15, 16, 18, 0.05), 0 1px 2px -1px rgba(15, 16, 18, 0.04)',
         'card': '0 4px 16px -4px rgba(15, 16, 18, 0.08), 0 2px 6px -2px rgba(15, 16, 18, 0.05)',
         'elevated': '0 16px 40px -8px rgba(15, 16, 18, 0.16), 0 6px 16px -4px rgba(15, 16, 18, 0.08)',
-        'accent': '0 8px 28px -6px rgba(200, 83, 58, 0.28)',
-        'glow-accent': '0 0 32px -6px rgba(200, 83, 58, 0.30)',
-        'glow-sage': '0 0 32px -6px rgba(62, 107, 78, 0.25)',
+        'accent': '0 8px 28px -6px rgba(0, 77, 77, 0.20)',
+        'glow-accent': '0 0 32px -6px rgba(14, 124, 123, 0.20)',
+        'glow-sage': '0 0 32px -6px rgba(14, 124, 123, 0.16)',
         'inner-top': 'inset 0 1px 0 0 rgba(255,255,255,0.08)',
       },
       borderRadius: {
@@ -91,3 +93,4 @@ export default {
   },
   plugins: [],
 }
+

@@ -35,7 +35,7 @@ export function NotFoundPage({ onNavigate }: SubPageProps) {
           className="w-full py-3 px-4 bg-foreground text-surface font-semibold rounded-xl shadow-subtle flex items-center justify-center gap-2"
         >
           <span>Return to Homepage</span>
-          <IconArrowRight className="w-4 h-4 text-accent" />
+          <IconArrowRight className="w-4 h-4 text-mint" />
         </button>
         <button
           onClick={() => onNavigate('/faq')}

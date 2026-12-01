@@ -163,7 +163,7 @@ export function Damu3DCharacter({
         <button
           type="button"
           onClick={handleWave}
-          className="mt-1 flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#29231F]/05 border border-[#29231F]/08 text-2xs font-mono text-[#65564C] tracking-wider shadow-xs cursor-pointer select-none"
+          className="mt-1 flex items-center gap-1.5 px-3 py-1 rounded-full bg-white border border-border text-2xs font-mono text-foreground-muted tracking-wider shadow-xs cursor-pointer select-none"
         >
           <span className="w-1.5 h-1.5 rounded-full bg-accent/80 animate-pulse" />
           <span>Tap Damu to wave</span>

@@ -13,7 +13,7 @@ export function SeoHead({
   title,
   description,
   canonicalUrl,
-  ogImage = 'https://www.aarogyadamu.com/og-image.png',
+  ogImage = 'https://www.aarogyadamu.com/brand/open-graph-1200x630.jpg',
   schemaJson,
   robots = 'index, follow, max-image-preview:large',
 }: SeoProps) {

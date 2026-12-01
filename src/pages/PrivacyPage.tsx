@@ -1,4 +1,4 @@
-import React from 'react';
+﻿import React from 'react';
 import { SeoHead } from '../components/seo/SeoHead';
 import { ROUTES_METADATA } from '../lib/routes';
 
@@ -15,10 +15,10 @@ export function PrivacyPage({ onNavigate, onOpenGetStarted }: SubPageProps) {
       <div className="space-y-3">
         <span className="text-xs font-semibold uppercase tracking-wider text-sage">Data Safeguards & Rights</span>
         <h1 className="font-serif text-4xl font-bold text-foreground">Privacy Policy</h1>
-        <p className="text-xs text-foreground-muted">Effective Date: September 2026</p>
+        <p className="text-sm text-foreground-muted">Effective Date: September 2026</p>
       </div>
 
-      <div className="p-8 sm:p-10 rounded-3xl bg-surface border border-foreground/10 space-y-8 text-xs text-foreground-muted leading-relaxed">
+      <div className="p-8 sm:p-10 rounded-3xl bg-surface border border-foreground/10 space-y-8 text-sm text-foreground-muted leading-relaxed">
         <section className="space-y-2">
           <h2 className="font-serif text-lg font-bold text-foreground">1. Public Website Scope</h2>
           <p>
@@ -27,7 +27,7 @@ export function PrivacyPage({ onNavigate, onOpenGetStarted }: SubPageProps) {
           </p>
           <div className="p-4 rounded-2xl bg-surface-subtle border border-foreground/10 text-foreground space-y-1 mt-3">
             <strong className="text-xs font-semibold block">Public Site Health Data Boundary:</strong>
-            <p className="text-xs text-foreground-muted">
+            <p className="text-sm text-foreground-muted">
               The public marketing website does not request, require, or process sensitive health information such as medical records, lab reports, prescriptions, clinical diagnoses, or health conditions. Please do not submit medical information through our contact or early-access forms.
             </p>
           </div>
@@ -75,7 +75,7 @@ export function PrivacyPage({ onNavigate, onOpenGetStarted }: SubPageProps) {
         <section className="space-y-2">
           <h2 className="font-serif text-lg font-bold text-foreground">6. Technical Safeguards</h2>
           <p>
-            We employ industry-standard administrative, technical, and physical safeguards—including TLS encryption for all data in transit and restricted server-side access controls—to protect information collected through our website.
+            We employ industry-standard administrative, technical, and physical safeguardsâ€”including TLS encryption for all data in transit and restricted server-side access controlsâ€”to protect information collected through our website.
           </p>
         </section>
 
@@ -89,3 +89,4 @@ export function PrivacyPage({ onNavigate, onOpenGetStarted }: SubPageProps) {
     </div>
   );
 }
+

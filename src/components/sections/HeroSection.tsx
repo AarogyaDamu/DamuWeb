@@ -63,7 +63,7 @@ function CombinedHubSpokeVisual({ reduced }: { reduced: boolean }) {
         <circle
           cx={cx} cy={cy} r={r}
           fill="none"
-          stroke="rgba(15, 16, 18, 0.04)"
+          stroke="rgba(0, 77, 77, 0.08)"
           strokeWidth="1"
         />
 
@@ -73,7 +73,7 @@ function CombinedHubSpokeVisual({ reduced }: { reduced: boolean }) {
             key={`line-${i}`}
             x1={p.x} y1={p.y}
             x2={cx} y2={cy}
-            stroke="rgba(200, 83, 58, 0.22)"
+            stroke="rgba(14, 124, 123, 0.28)"
             strokeWidth="1.2"
             strokeDasharray="4 4"
             initial={{ opacity: 0, pathLength: 0 }}
@@ -90,7 +90,7 @@ function CombinedHubSpokeVisual({ reduced }: { reduced: boolean }) {
           <motion.circle
             key={`particle-${i}`}
             r="2.5"
-            fill="#C8533A"
+            fill="#0E7C7B"
             initial={{ cx: p.x, cy: p.y, opacity: 0 }}
             animate={{
               cx: [p.x, cx],
@@ -119,7 +119,7 @@ function CombinedHubSpokeVisual({ reduced }: { reduced: boolean }) {
             <motion.circle
               cx={p.x} cy={p.y} r="31"
               fill="white"
-              stroke="rgba(15, 16, 18, 0.12)"
+              stroke="rgba(0, 77, 77, 0.16)"
               strokeWidth="1.2"
               initial={{ opacity: 0, scale: 0.5 }}
               animate={{ opacity: active ? 1 : 0, scale: active ? 1 : 0.5 }}
@@ -132,7 +132,7 @@ function CombinedHubSpokeVisual({ reduced }: { reduced: boolean }) {
             {/* Top subtle accent dot */}
             <motion.circle
               cx={p.x} cy={p.y - 15} r="1.5"
-              fill="rgba(200, 83, 58, 0.6)"
+              fill="rgba(14, 124, 123, 0.7)"
               initial={{ opacity: 0 }}
               animate={{ opacity: active ? 1 : 0 }}
               transition={{ delay: i * 0.05 + 0.2 }}
@@ -144,8 +144,8 @@ function CombinedHubSpokeVisual({ reduced }: { reduced: boolean }) {
               textAnchor="middle"
               dominantBaseline="middle"
               fontSize="8.5"
-              fill="#3A3C45"
-              fontFamily="Plus Jakarta Sans, sans-serif"
+              fill="#315F5D"
+              fontFamily="Inter, system-ui, sans-serif"
               fontWeight="600"
               initial={{ opacity: 0 }}
               animate={{ opacity: active ? 1 : 0 }}
@@ -161,7 +161,7 @@ function CombinedHubSpokeVisual({ reduced }: { reduced: boolean }) {
         <motion.circle
           cx={cx} cy={cy} r="74"
           fill="none"
-          stroke="rgba(200, 83, 58, 0.12)"
+          stroke="rgba(14, 124, 123, 0.16)"
           strokeWidth="1"
           initial={{ opacity: 0, scale: 0.8 }}
           animate={{ opacity: active ? 1 : 0, scale: active ? 1 : 0.8 }}
@@ -171,7 +171,7 @@ function CombinedHubSpokeVisual({ reduced }: { reduced: boolean }) {
         <motion.circle
           cx={cx} cy={cy} r="64"
           fill="none"
-          stroke="rgba(200, 83, 58, 0.22)"
+          stroke="rgba(14, 124, 123, 0.28)"
           strokeWidth="1.2"
           initial={{ opacity: 0, scale: 0.85 }}
           animate={{ opacity: active ? 1 : 0, scale: active ? 1 : 0.85 }}
@@ -181,12 +181,12 @@ function CombinedHubSpokeVisual({ reduced }: { reduced: boolean }) {
         {/* Central Dark Sphere */}
         <motion.circle
           cx={cx} cy={cy} r="54"
-          fill="#0F1012"
+          fill="#004D4D"
           initial={{ scale: 0.3, opacity: 0 }}
           animate={{ scale: active ? 1 : 0.3, opacity: active ? 1 : 0 }}
           transition={{ duration: 0.6, delay: 0.15, ease: [0.175, 0.885, 0.32, 1.275] }}
           style={{
-            filter: 'drop-shadow(0px 8px 24px rgba(200, 83, 58, 0.2))',
+            filter: 'drop-shadow(0px 8px 24px rgba(0, 77, 77, 0.18))',
           }}
         />
 
@@ -196,7 +196,7 @@ function CombinedHubSpokeVisual({ reduced }: { reduced: boolean }) {
           dominantBaseline="middle"
           fontSize="8.5"
           fill="rgba(255, 255, 255, 0.55)"
-          fontFamily="Plus Jakarta Sans, sans-serif"
+          fontFamily="Inter, system-ui, sans-serif"
           letterSpacing="0.16em"
           fontWeight="600"
           initial={{ opacity: 0 }}
@@ -212,7 +212,7 @@ function CombinedHubSpokeVisual({ reduced }: { reduced: boolean }) {
           dominantBaseline="middle"
           fontSize="11"
           fill="#FFFFFF"
-          fontFamily="Plus Jakarta Sans, sans-serif"
+          fontFamily="Inter, system-ui, sans-serif"
           letterSpacing="0.14em"
           fontWeight="700"
           initial={{ opacity: 0 }}
@@ -232,14 +232,14 @@ export function HeroSection({ onNavigate, onOpenEarlyAccess }: HeroSectionProps)
   return (
     <section
       id="hero"
-      className="relative min-h-screen flex flex-col justify-between pt-24 sm:pt-28 pb-16 px-4 sm:px-6 lg:px-8 overflow-hidden bg-grid"
+      className="relative min-h-screen flex flex-col justify-between pt-24 sm:pt-28 pb-16 px-4 sm:px-6 lg:px-8 overflow-hidden bg-light-mint"
       aria-label="Personal Health Intelligence"
     >
       {/* Subtle warm radial glow background */}
       <div
         className="pointer-events-none absolute inset-0"
         style={{
-          background: 'radial-gradient(ellipse 70% 60% at 50% 30%, rgba(200, 83, 58, 0.04) 0%, transparent 70%)',
+          background: 'radial-gradient(ellipse 70% 60% at 50% 30%, rgba(167, 230, 195, 0.22) 0%, transparent 70%)',
         }}
         aria-hidden="true"
       />
@@ -256,7 +256,7 @@ export function HeroSection({ onNavigate, onOpenEarlyAccess }: HeroSectionProps)
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.5, delay: 0.1 }}
             >
-              <span className="inline-block text-2xs font-mono font-semibold tracking-widest-2 text-foreground-subtle uppercase">
+              <span className="inline-flex items-center text-2xs font-mono font-semibold tracking-widest-2 text-foreground-subtle uppercase">
                 PERSONAL HEALTH INTELLIGENCE
               </span>
             </motion.div>
