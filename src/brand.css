@@ -1,0 +1,13 @@
+/* AarogyaDamu approved Palette 1 */
+:root {
+  --ad-deep-teal: #004D4D;
+  --ad-teal: #0E7C7B;
+  --ad-mint: #A7E6C3;
+  --ad-light-mint: #E6F8EF;
+  --ad-white: #FFFFFF;
+  --ad-wordmark-gradient: linear-gradient(90deg, #4FCBA2, #79DDB2);
+  --ad-ui-font: Inter, system-ui, sans-serif;
+}
+/* Prefer original logo SVGs to recoloring with CSS. */
+.ad-text { color: var(--ad-deep-teal); }
+.ad-background { background: var(--ad-light-mint); }

@@ -30,6 +30,8 @@ const server = http.createServer((req, res) => {
         ? 'application/json; charset=UTF-8'
         : ext === '.png'
         ? 'image/png'
+        : ext === '.jpg' || ext === '.jpeg'
+        ? 'image/jpeg'
         : ext === '.webp'
         ? 'image/webp'
         : ext === '.svg'

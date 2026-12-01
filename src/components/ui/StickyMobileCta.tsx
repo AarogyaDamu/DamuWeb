@@ -23,7 +23,7 @@ export function StickyMobileCta({ onOpenGetStarted, onOpenEarlyAccess }: StickyM
         aria-label="Get in Touch"
       >
         <span>Get in Touch</span>
-        <IconArrowRight className="w-4 h-4 text-accent" />
+        <IconArrowRight className="w-4 h-4 text-mint" />
       </button>
     </div>
   );

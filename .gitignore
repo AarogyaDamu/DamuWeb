@@ -35,3 +35,4 @@ private_keys
 .vercel
 .env*
 !.env.example
+.preview/

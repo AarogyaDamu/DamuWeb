@@ -144,13 +144,15 @@ The site is coded to run at `https://aarogyadamu.com` (canonical URLs, sitemap, 
 
 ## 8. Brand & Social Assets
 
-The following assets live in `public/` and are referenced by `index.html` / `site.webmanifest`:
+The approved AarogyaDamu brand assets live under `public/brand/` and `public/icons/`:
 
-- `favicon.ico`, `favicon-32x32.png`, `favicon-16x16.png` — browser tab icons.
-- `apple-touch-icon.png` (180×180), `android-chrome-192x192.png`, `android-chrome-512x512.png` — iOS home screen + PWA icons.
-- `og-image.png` (1200×630) — social preview for LinkedIn, WhatsApp, X, Facebook, Slack, iMessage.
-- `site.webmanifest` — PWA metadata.
+- `public/brand/primary_horizontal_outlined.svg` — website header wordmark.
+- `public/brand/horizontal_reverse_dark.svg` — footer wordmark for the Deep Teal surface.
+- `public/brand/mark_primary_gradient.svg` — standalone four-petal identity mark.
+- `public/brand/open-graph-1200x630.jpg` — optimized social preview artwork.
+- `public/icons/favicon.svg`, `public/icons/favicon.ico`, and `public/icons/site.webmanifest` — browser and PWA metadata.
+- `public/icons/apple-touch-icon.png`, `public/icons/android-chrome-192x192.png`, and `public/icons/android-chrome-512x512.png` — device icons referenced by the manifest.
 
-To regenerate all of them from the brand system, run `node scripts/generate-brand-assets.mjs` (requires `sharp`: `npm i -D sharp`). Edit `scripts/generate-brand-assets.mjs` to change the wordmark, colors, or layout.
+These files are copied from the approved Brand Identity v1.0 package. Keep `index.html`, route metadata, and the manifest references aligned if the asset paths change.
 
 After changing any social image, re-scrape the preview with the [LinkedIn Post Inspector](https://www.linkedin.com/post-inspector/), Facebook Sharing Debugger, and X Card Validator so caches update.

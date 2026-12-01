@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react';
+﻿import React, { useState, useEffect } from 'react';
 import { SeoHead } from '../components/seo/SeoHead';
 import { Breadcrumbs } from '../components/ui/Breadcrumbs';
 import { IconArrowRight, IconAlertCircle } from '../components/ui/CustomSvgIcons';
@@ -106,7 +106,7 @@ export function ContactPage({ onNavigate, onOpenGetStarted }: SubPageProps) {
       <div className="max-w-2xl mx-auto p-8 sm:p-10 rounded-3xl bg-surface border border-foreground/10 shadow-subtle">
         <form onSubmit={handleSubmit} className="space-y-4">
             <div>
-              <label htmlFor="contact-name" className="block text-xs font-medium text-foreground mb-1">
+              <label htmlFor="contact-name" className="block text-sm font-medium text-foreground mb-1">
                 Full Name <span className="text-accent">*</span>
               </label>
               <input
@@ -119,7 +119,7 @@ export function ContactPage({ onNavigate, onOpenGetStarted }: SubPageProps) {
                 aria-required="true"
                 aria-invalid={!!errors.name}
                 aria-describedby={errors.name ? 'contact-name-error' : undefined}
-                className={`w-full px-4 py-3 rounded-xl bg-background border text-xs text-foreground placeholder:text-foreground-subtle focus:outline-none ${
+                className={`w-full px-4 py-3 rounded-xl bg-background border text-base text-foreground placeholder:text-foreground-subtle focus:outline-none ${
                   errors.name ? 'border-rose-500 focus:ring-1 focus:ring-rose-500' : 'border-foreground/15 focus:border-accent'
                 }`}
               />
@@ -131,7 +131,7 @@ export function ContactPage({ onNavigate, onOpenGetStarted }: SubPageProps) {
             </div>
 
             <div>
-              <label htmlFor="contact-email" className="block text-xs font-medium text-foreground mb-1">
+              <label htmlFor="contact-email" className="block text-sm font-medium text-foreground mb-1">
                 Email Address <span className="text-accent">*</span>
               </label>
               <input
@@ -144,7 +144,7 @@ export function ContactPage({ onNavigate, onOpenGetStarted }: SubPageProps) {
                 aria-required="true"
                 aria-invalid={!!errors.email}
                 aria-describedby={errors.email ? 'contact-email-error' : undefined}
-                className={`w-full px-4 py-3 rounded-xl bg-background border text-xs text-foreground placeholder:text-foreground-subtle focus:outline-none ${
+                className={`w-full px-4 py-3 rounded-xl bg-background border text-base text-foreground placeholder:text-foreground-subtle focus:outline-none ${
                   errors.email ? 'border-rose-500 focus:ring-1 focus:ring-rose-500' : 'border-foreground/15 focus:border-accent'
                 }`}
               />
@@ -156,12 +156,12 @@ export function ContactPage({ onNavigate, onOpenGetStarted }: SubPageProps) {
             </div>
 
             <div>
-              <label htmlFor="contact-subject" className="block text-xs font-medium text-foreground mb-1">Inquiry Subject</label>
+              <label htmlFor="contact-subject" className="block text-sm font-medium text-foreground mb-1">Inquiry Subject</label>
               <select
                 id="contact-subject"
                 value={formData.subject}
                 onChange={(e) => setFormData({ ...formData, subject: e.target.value })}
-                className="w-full px-4 py-3 rounded-xl bg-background border border-foreground/15 text-xs text-foreground focus:outline-none focus:border-accent"
+                className="w-full px-4 py-3 rounded-xl bg-background border border-foreground/15 text-base text-foreground focus:outline-none focus:border-accent"
               >
                 <option value="General Inquiry">General Product Inquiry</option>
                 <option value="Doctor Integration">Doctor & Clinic Integration</option>
@@ -171,7 +171,7 @@ export function ContactPage({ onNavigate, onOpenGetStarted }: SubPageProps) {
             </div>
 
             <div>
-              <label htmlFor="contact-message" className="block text-xs font-medium text-foreground mb-1">
+              <label htmlFor="contact-message" className="block text-sm font-medium text-foreground mb-1">
                 Your Message <span className="text-accent">*</span>
               </label>
               <textarea
@@ -183,7 +183,7 @@ export function ContactPage({ onNavigate, onOpenGetStarted }: SubPageProps) {
                 aria-required="true"
                 aria-invalid={!!errors.message}
                 aria-describedby={errors.message ? 'contact-message-error' : undefined}
-                className={`w-full px-4 py-3 rounded-xl bg-background border text-xs text-foreground placeholder:text-foreground-subtle focus:outline-none ${
+                className={`w-full px-4 py-3 rounded-xl bg-background border text-base text-foreground placeholder:text-foreground-subtle focus:outline-none ${
                   errors.message ? 'border-rose-500 focus:ring-1 focus:ring-rose-500' : 'border-foreground/15 focus:border-accent'
                 }`}
               />
@@ -207,7 +207,7 @@ export function ContactPage({ onNavigate, onOpenGetStarted }: SubPageProps) {
               className="w-full py-3.5 px-4 bg-foreground hover:bg-surface-dark-card text-surface font-semibold text-xs rounded-xl shadow-card transition-all disabled:opacity-50 flex items-center justify-center gap-2"
             >
               {isSubmitting ? 'Sending Message...' : 'Send Message'}
-              <IconArrowRight className="w-4 h-4 text-accent" />
+              <IconArrowRight className="w-4 h-4 text-mint" />
             </button>
 
             <p className="text-[11px] text-foreground-subtle text-center leading-relaxed pt-1">
@@ -220,3 +220,4 @@ export function ContactPage({ onNavigate, onOpenGetStarted }: SubPageProps) {
       </div>
     );
   }
+

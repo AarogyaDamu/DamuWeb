@@ -40,8 +40,8 @@ function StageVisual({ visual, active }: { visual: string; active: boolean }) {
           <motion.rect
             key={i}
             x={x} y={y} width="20" height="12" rx="3"
-            fill={i % 3 === 0 ? 'rgba(200,83,58,0.1)' : 'rgba(15,16,18,0.04)'}
-            stroke={i % 3 === 0 ? '#C8533A' : 'rgba(15,16,18,0.35)'}
+            fill={i % 3 === 0 ? 'rgba(14,124,123,0.12)' : 'rgba(0,77,77,0.05)'}
+            stroke={i % 3 === 0 ? '#0E7C7B' : 'rgba(0,77,77,0.36)'}
             strokeWidth="1.5"
             initial={{ opacity: 0 }}
             animate={{ opacity: active ? 1 : 0.4 }}
@@ -60,8 +60,8 @@ function StageVisual({ visual, active }: { visual: string; active: boolean }) {
           <React.Fragment key={i}>
             <motion.rect
               x={x} y={y} width="20" height="12" rx="3"
-              fill="rgba(15,16,18,0.04)"
-              stroke="rgba(15,16,18,0.4)"
+              fill="rgba(0,77,77,0.05)"
+              stroke="rgba(0,77,77,0.4)"
               strokeWidth="1.5"
               initial={{ opacity: 0 }} animate={{ opacity: active ? 1 : 0.4 }}
               transition={{ delay: i * 0.05 }}
@@ -69,7 +69,7 @@ function StageVisual({ visual, active }: { visual: string; active: boolean }) {
             {i < items.length - 1 && (
               <motion.line
                 x1={x + 10} y1={y + 6} x2={items[i + 1][0] + 10} y2={items[i + 1][1] + 6}
-                stroke="#C8533A" strokeWidth="1.5" strokeDasharray="3 3"
+                stroke="#0E7C7B" strokeWidth="1.5" strokeDasharray="3 3"
                 initial={{ opacity: 0, pathLength: 0 }}
                 animate={{ opacity: active ? 1 : 0.5, pathLength: 1 }}
                 transition={{ duration: 0.6, delay: i * 0.06 }}
@@ -85,15 +85,15 @@ function StageVisual({ visual, active }: { visual: string; active: boolean }) {
     return (
       <svg viewBox="0 0 120 80" className="w-full h-full" aria-hidden="true">
         <motion.line x1="10" y1="40" x2="110" y2="40"
-          stroke="rgba(15,16,18,0.3)" strokeWidth="1.5"
+          stroke="rgba(0,77,77,0.35)" strokeWidth="1.5"
           initial={{ pathLength: 0, opacity: 0 }}
           animate={{ pathLength: 1, opacity: 1 }}
           transition={{ duration: 0.8 }}
         />
         {[20, 40, 60, 80, 100].map((x, i) => (
           <motion.circle key={i} cx={x} cy={40} r="6"
-            fill={i === 2 ? '#C8533A' : 'rgba(15,16,18,0.2)'}
-            stroke={i === 2 ? 'rgba(200,83,58,0.4)' : 'rgba(15,16,18,0.4)'}
+            fill={i === 2 ? '#0E7C7B' : 'rgba(0,77,77,0.22)'}
+            stroke={i === 2 ? 'rgba(14,124,123,0.45)' : 'rgba(0,77,77,0.42)'}
             strokeWidth="1.5"
             initial={{ opacity: 0, scale: 0 }}
             animate={{ opacity: 1, scale: 1 }}
@@ -108,19 +108,19 @@ function StageVisual({ visual, active }: { visual: string; active: boolean }) {
   return (
     <svg viewBox="0 0 120 80" className="w-full h-full" aria-hidden="true">
       <motion.circle cx="60" cy="40" r="28"
-        fill="none" stroke="rgba(15,16,18,0.2)" strokeWidth="1.5"
+        fill="none" stroke="rgba(0,77,77,0.24)" strokeWidth="1.5"
         initial={{ scale: 0, opacity: 0 }}
         animate={{ scale: 1, opacity: 1 }}
         transition={{ duration: 0.5 }}
       />
       <motion.circle cx="60" cy="40" r="18"
-        fill="rgba(200,83,58,0.12)" stroke="#C8533A" strokeWidth="1.5"
+        fill="rgba(14,124,123,0.14)" stroke="#0E7C7B" strokeWidth="1.5"
         initial={{ scale: 0, opacity: 0 }}
         animate={{ scale: 1, opacity: 1 }}
         transition={{ duration: 0.5, delay: 0.15 }}
       />
       <motion.circle cx="60" cy="40" r="6"
-        fill="#C8533A"
+        fill="#0E7C7B"
         initial={{ scale: 0, opacity: 0 }}
         animate={{ scale: 1, opacity: 1 }}
         transition={{ duration: 0.4, delay: 0.3 }}

@@ -1,21 +1,30 @@
+@import './brand.css';
+
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
 
 @layer base {
   :root {
-    --background: #F7F6F3;
-    --foreground: #0F1012;
-    --foreground-muted: #5A5C63;
-    --foreground-subtle: #9A9CA5;
+    --brand-deep-teal: var(--ad-deep-teal);
+    --brand-teal: var(--ad-teal);
+    --brand-mint: var(--ad-mint);
+    --brand-light-mint: var(--ad-light-mint);
+    --brand-white: var(--ad-white);
+    --brand-wordmark-gradient: var(--ad-wordmark-gradient);
+    --brand-font: var(--ad-ui-font);
+    --background: var(--brand-white);
+    --foreground: var(--brand-deep-teal);
+    --foreground-muted: #315F5D;
+    --foreground-subtle: #4E7471;
     --surface: #FFFFFF;
-    --surface-subtle: #F0EEE9;
-    --surface-dark: #0F1012;
-    --surface-dark-card: #181A1E;
-    --accent: #C8533A;
-    --accent-hover: #B84A32;
-    --sage: #3E6B4E;
-    --border: rgba(15, 16, 18, 0.08);
+    --surface-subtle: var(--brand-light-mint);
+    --surface-dark: var(--brand-deep-teal);
+    --surface-dark-card: var(--brand-teal);
+    --accent: var(--brand-teal);
+    --accent-hover: var(--brand-deep-teal);
+    --sage: var(--brand-teal);
+    --border: rgba(0, 77, 77, 0.10);
     --border-dark: rgba(255, 255, 255, 0.08);
   }
 
@@ -38,31 +47,55 @@
 
   /* Custom scrollbar */
   ::-webkit-scrollbar { width: 6px; }
-  ::-webkit-scrollbar-track { background: #F7F6F3; }
-  ::-webkit-scrollbar-thumb { background: #C8C5BC; border-radius: 3px; }
-  ::-webkit-scrollbar-thumb:hover { background: #A8A5A0; }
+  ::-webkit-scrollbar-track { background: var(--brand-light-mint); }
+  ::-webkit-scrollbar-thumb { background: rgba(0, 77, 77, 0.3); border-radius: 3px; }
+  ::-webkit-scrollbar-thumb:hover { background: rgba(0, 77, 77, 0.5); }
 
   body {
-    background-color: #F7F6F3;
-    color: #0F1012;
+    background-color: var(--background);
+    color: var(--foreground);
+    font-family: var(--brand-font);
     overflow-x: hidden;
   }
 
   ::selection {
-    background: rgba(200, 83, 58, 0.15);
-    color: #C8533A;
+    background: rgba(167, 230, 195, 0.7);
+    color: var(--brand-deep-teal);
   }
+
+  :focus-visible {
+    outline: 3px solid var(--brand-teal);
+    outline-offset: 3px;
+  }
+
+  button, input, select, textarea { font: inherit; }
 }
 
 @layer utilities {
   .text-balance { text-wrap: balance; }
   .text-pretty { text-wrap: pretty; }
 
+  .nav-link-active { position: relative; }
+  .nav-link-active::after {
+    content: '';
+    position: absolute;
+    bottom: 4px;
+    left: 14px;
+    right: 14px;
+    height: 2px;
+    border-radius: 999px;
+    background: var(--brand-teal);
+  }
+
+  /* Teal accent text becomes mint on the deep-teal panels for readable contrast. */
+  .bg-surface-dark .text-accent,
+  .bg-surface-dark .text-sage { color: var(--brand-mint); }
+
   /* Subtle grid pattern */
   .bg-grid {
     background-image:
-      linear-gradient(rgba(15, 16, 18, 0.03) 1px, transparent 1px),
-      linear-gradient(90deg, rgba(15, 16, 18, 0.03) 1px, transparent 1px);
+      linear-gradient(rgba(0, 77, 77, 0.035) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(0, 77, 77, 0.035) 1px, transparent 1px);
     background-size: 48px 48px;
   }
 

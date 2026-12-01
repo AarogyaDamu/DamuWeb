@@ -65,7 +65,7 @@ function buildMetaHtml(meta) {
   lines.push(`    <meta property="og:description" content="${escapeXml(meta.description)}" />`);
   lines.push(`    <meta property="og:image" content="${escapeXml(meta.ogImage)}" />`);
   lines.push(`    <meta property="og:image:secure_url" content="${escapeXml(meta.ogImage)}" />`);
-  lines.push(`    <meta property="og:image:type" content="image/png" />`);
+  lines.push(`    <meta property="og:image:type" content="image/jpeg" />`);
   lines.push(`    <meta property="og:image:width" content="1200" />`);
   lines.push(`    <meta property="og:image:height" content="630" />`);
   lines.push(`    <meta property="og:image:alt" content="AarogyaDamu — Personal Health Intelligence" />`);

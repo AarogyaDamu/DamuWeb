@@ -1,4 +1,4 @@
-import React from 'react';
+﻿import React from 'react';
 import { SeoHead } from '../components/seo/SeoHead';
 import { ROUTES_METADATA } from '../lib/routes';
 
@@ -15,10 +15,10 @@ export function SecurityPage({ onNavigate, onOpenGetStarted }: SubPageProps) {
       <div className="space-y-3">
         <span className="text-xs font-semibold uppercase tracking-wider text-accent">Security & Protection</span>
         <h1 className="font-serif text-4xl font-bold text-foreground">Security Practices</h1>
-        <p className="text-xs text-foreground-muted">Safeguarding information and infrastructure design</p>
+        <p className="text-sm text-foreground-muted">Safeguarding information and infrastructure design</p>
       </div>
 
-      <div className="p-8 sm:p-10 rounded-3xl bg-surface border border-foreground/10 space-y-8 text-xs text-foreground-muted leading-relaxed">
+      <div className="p-8 sm:p-10 rounded-3xl bg-surface border border-foreground/10 space-y-8 text-sm text-foreground-muted leading-relaxed">
         <section className="space-y-2">
           <h2 className="font-serif text-lg font-bold text-foreground">1. Security by Design</h2>
           <p>
@@ -57,3 +57,4 @@ export function SecurityPage({ onNavigate, onOpenGetStarted }: SubPageProps) {
     </div>
   );
 }
+

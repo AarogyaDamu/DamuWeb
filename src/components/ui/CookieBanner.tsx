@@ -118,12 +118,12 @@ export function CookieBanner({
       {/* 1. Floating Banner UI (Non-blocking bottom card) */}
       {bannerVisible && !modalOpen && (
         <div
-          className="fixed bottom-4 left-4 right-4 md:left-auto md:right-4 md:max-w-lg z-50 p-5 rounded-2xl bg-surface-dark text-surface border border-surface/10 shadow-elevated animate-fade-in-up"
+          className="fixed bottom-[5.5rem] md:bottom-4 left-4 right-4 md:left-auto md:right-4 md:max-w-lg z-50 p-5 rounded-2xl bg-surface-dark text-surface border border-surface/10 shadow-elevated animate-fade-in-up"
           role="region"
           aria-label="Privacy & Analytics Consent"
         >
           <div className="flex items-start gap-3.5">
-            <div className="p-2.5 rounded-xl bg-surface/10 text-accent shrink-0 mt-0.5">
+            <div className="p-2.5 rounded-xl bg-surface/10 text-mint shrink-0 mt-0.5">
               <IconShield className="w-5 h-5" />
             </div>
             <div className="space-y-3 text-xs flex-1">
@@ -135,7 +135,7 @@ export function CookieBanner({
                     onClick={() => {
                       if (onNavigate) onNavigate('/privacy');
                     }}
-                    className="text-accent hover:underline font-medium focus:outline-none focus-visible:ring-1 focus-visible:ring-accent rounded"
+                    className="text-mint hover:underline font-medium focus:outline-none focus-visible:ring-1 focus-visible:ring-mint rounded"
                   >
                     Privacy Policy
                   </button>.

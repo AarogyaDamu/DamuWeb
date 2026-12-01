@@ -1,4 +1,4 @@
-import React from 'react';
+﻿import React from 'react';
 import { SeoHead } from '../components/seo/SeoHead';
 import { IconAlertCircle } from '../components/ui/CustomSvgIcons';
 import { ROUTES_METADATA } from '../lib/routes';
@@ -16,10 +16,10 @@ export function TermsPage({ onNavigate, onOpenGetStarted }: SubPageProps) {
       <div className="space-y-3">
         <span className="text-xs font-semibold uppercase tracking-wider text-foreground-subtle">Terms and Boundaries</span>
         <h1 className="font-serif text-4xl font-bold text-foreground">Terms of Service and Clinical Disclaimer</h1>
-        <p className="text-xs text-foreground-muted">Effective Date: September 2026</p>
+        <p className="text-sm text-foreground-muted">Effective Date: September 2026</p>
       </div>
 
-      <div className="p-8 rounded-3xl bg-surface border border-foreground/10 space-y-6 text-xs text-foreground-muted leading-relaxed">
+      <div className="p-8 rounded-3xl bg-surface border border-foreground/10 space-y-6 text-sm text-foreground-muted leading-relaxed">
         <section className="p-4 rounded-2xl bg-amber-50 border border-amber-200 text-amber-900 space-y-2">
           <div className="flex items-center gap-2 font-bold text-xs">
             <IconAlertCircle className="w-4 h-4 text-amber-600" /> MANDATORY MEDICAL BOUNDARY NOTICE
@@ -47,3 +47,4 @@ export function TermsPage({ onNavigate, onOpenGetStarted }: SubPageProps) {
     </div>
   );
 }
+

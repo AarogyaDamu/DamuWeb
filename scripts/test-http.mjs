@@ -38,7 +38,17 @@ const server = http.createServer((req, res) => {
 
   if (fs.existsSync(filePath) && fs.statSync(filePath).isFile()) {
     const ext = path.extname(filePath);
-    const contentType = ext === '.html' ? 'text/html; charset=UTF-8' : ext === '.xml' ? 'application/xml; charset=UTF-8' : 'text/plain';
+    const contentTypes = {
+      '.html': 'text/html; charset=UTF-8',
+      '.xml': 'application/xml; charset=UTF-8',
+      '.svg': 'image/svg+xml',
+      '.ico': 'image/x-icon',
+      '.png': 'image/png',
+      '.jpg': 'image/jpeg',
+      '.jpeg': 'image/jpeg',
+      '.webmanifest': 'application/manifest+json',
+    };
+    const contentType = contentTypes[ext] || 'text/plain';
     res.writeHead(200, { 'Content-Type': contentType });
     res.end(fs.readFileSync(filePath));
     return;
@@ -61,6 +71,16 @@ server.listen(0, '127.0.0.1', async () => {
 
   const testUrls = [
     { url: '/', expectStatus: 200, expectText: 'AarogyaDamu' },
+    { url: '/brand/primary_horizontal_outlined.svg', expectStatus: 200, expectType: 'image/svg+xml' },
+    { url: '/brand/horizontal_reverse_dark.svg', expectStatus: 200, expectType: 'image/svg+xml' },
+    { url: '/brand/mark_primary_gradient.svg', expectStatus: 200, expectType: 'image/svg+xml' },
+    { url: '/brand/open-graph-1200x630.jpg', expectStatus: 200, expectType: 'image/jpeg' },
+    { url: '/icons/favicon.svg', expectStatus: 200, expectType: 'image/svg+xml' },
+    { url: '/icons/favicon.ico', expectStatus: 200, expectType: 'image/x-icon' },
+    { url: '/icons/apple-touch-icon.png', expectStatus: 200, expectType: 'image/png' },
+    { url: '/icons/android-chrome-192x192.png', expectStatus: 200, expectType: 'image/png' },
+    { url: '/icons/android-chrome-512x512.png', expectStatus: 200, expectType: 'image/png' },
+    { url: '/icons/site.webmanifest', expectStatus: 200, expectType: 'application/manifest+json' },
     { url: '/about', expectStatus: 200, expectText: 'Building the Intelligence Layer' },
     { url: '/faq', expectStatus: 200, expectText: 'Frequently Asked Questions' },
     { url: '/contact', expectStatus: 200, expectText: 'Contact AarogyaDamu' },
@@ -78,10 +98,12 @@ server.listen(0, '127.0.0.1', async () => {
       const response = await fetch(`http://127.0.0.1:${port}${t.url}`);
       const text = await response.text();
       const statusOk = response.status === t.expectStatus;
-      const textOk = text.includes(t.expectText);
+      const textOk = t.expectText === undefined || text.includes(t.expectText);
+      const typeOk = !t.expectType || response.headers.get('content-type') === t.expectType;
 
       assert(statusOk, `${t.url} returned HTTP ${response.status} (expected ${t.expectStatus})`);
-      assert(textOk, `${t.url} body contains expected substring "${t.expectText}"`);
+      if (t.expectText !== undefined) assert(textOk, `${t.url} body contains expected substring "${t.expectText}"`);
+      if (t.expectType) assert(typeOk, `${t.url} uses ${t.expectType} content type`);
     } catch (err) {
       assert(false, `${t.url} request failed with network error: ${err.message}`);
     }
