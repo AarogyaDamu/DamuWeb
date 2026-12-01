@@ -146,13 +146,13 @@ The site is coded to run at `https://aarogyadamu.com` (canonical URLs, sitemap, 
 
 The approved AarogyaDamu brand assets live under `public/brand/` and `public/icons/`:
 
-- `brand/primary_horizontal_outlined.svg` — website header wordmark.
-- `brand/horizontal_reverse_dark.svg` — footer wordmark for the Deep Teal surface.
-- `brand/mark_primary_gradient.svg` — standalone four-petal identity mark.
-- `brand/open-graph-1200x630.jpg` — optimized social preview artwork.
-- `icons/favicon.svg`, `icons/favicon.ico`, and `icons/site.webmanifest` — browser and PWA metadata.
-- `icons/apple-touch-icon.png`, `icons/android-chrome-192x192.png`, `icons/android-chrome-512x512.png` — device icons referenced by the manifest.
+- `public/brand/primary_horizontal_outlined.svg` — website header wordmark.
+- `public/brand/horizontal_reverse_dark.svg` — footer wordmark for the Deep Teal surface.
+- `public/brand/mark_primary_gradient.svg` — standalone four-petal identity mark.
+- `public/brand/open-graph-1200x630.jpg` — optimized social preview artwork.
+- `public/icons/favicon.svg`, `public/icons/favicon.ico`, and `public/icons/site.webmanifest` — browser and PWA metadata.
+- `public/icons/apple-touch-icon.png`, `public/icons/android-chrome-192x192.png`, and `public/icons/android-chrome-512x512.png` — device icons referenced by the manifest.
 
-These files are copied from the approved Brand Identity v1.0 package. Keep `index.html`, route metadata, and the manifest references aligned if the asset paths change. Do not regenerate these assets from the retired mark generator.
+These files are copied from the approved Brand Identity v1.0 package. Keep `index.html`, route metadata, and the manifest references aligned if the asset paths change.
 
 After changing any social image, re-scrape the preview with the [LinkedIn Post Inspector](https://www.linkedin.com/post-inspector/), Facebook Sharing Debugger, and X Card Validator so caches update.

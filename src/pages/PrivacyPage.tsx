@@ -75,7 +75,7 @@ export function PrivacyPage({ onNavigate, onOpenGetStarted }: SubPageProps) {
         <section className="space-y-2">
           <h2 className="font-serif text-lg font-bold text-foreground">6. Technical Safeguards</h2>
           <p>
-            We employ industry-standard administrative, technical, and physical safeguardsâ€”including TLS encryption for all data in transit and restricted server-side access controlsâ€”to protect information collected through our website.
+            We employ industry-standard administrative, technical, and physical safeguards—including TLS encryption for all data in transit and restricted server-side access controls—to protect information collected through our website.
           </p>
         </section>
 
