@@ -1,5 +1,5 @@
 ﻿import React from 'react';
-import { IconMail } from '../ui/CustomSvgIcons';
+import { IconLinkedIn, IconMail } from '../ui/CustomSvgIcons';
 import { trackEvent } from '../../lib/analytics';
 
 interface FooterProps {
@@ -28,29 +28,43 @@ export function Footer({ onNavigate, onOpenPrivacySettings }: FooterProps) {
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10 pb-10 border-b border-white/08">
 
           {/* Brand */}
-          <div className="lg:col-span-2 space-y-4">
-            <a
-              href="/"
-              onClick={(e) => {
-                if (!isPlainLeftClick(e)) return;
-                e.preventDefault();
-                trackEvent('nav_link_click', { link_name: 'home_brand', destination: '/' });
-                onNavigate('/');
-              }}
-              className="inline-flex items-center focus:outline-none focus-visible:ring-2 focus-visible:ring-mint rounded-lg"
-              aria-label="AarogyaDamu home"
-            >
-              <img src="/brand/horizontal_reverse_dark.svg" alt="AarogyaDamu" width="220" height="69" className="h-14 w-auto" />
-            </a>
-            <a
-              href="mailto:contact@aarogyadamu.com"
-              onClick={() => trackEvent('outbound_link_click', { link_text: 'email', destination: 'mailto:contact@aarogyadamu.com', source: 'footer' })}
-              className="inline-flex items-center gap-1.5 text-sm text-white/80 hover:text-white transition-colors"
-              aria-label="Email AarogyaDamu"
-            >
-              <IconMail className="w-4 h-4 text-mint" />
-              contact@aarogyadamu.com
-            </a>
+          <div className="lg:col-span-2">
+            <div className="flex flex-wrap items-center gap-x-6 gap-y-3">
+              <a
+                href="/"
+                onClick={(e) => {
+                  if (!isPlainLeftClick(e)) return;
+                  e.preventDefault();
+                  trackEvent('nav_link_click', { link_name: 'home_brand', destination: '/' });
+                  onNavigate('/');
+                }}
+                className="inline-flex items-center focus:outline-none focus-visible:ring-2 focus-visible:ring-mint rounded-lg"
+                aria-label="AarogyaDamu home"
+              >
+                <img src="/brand/horizontal_reverse_dark.svg" alt="AarogyaDamu" width="220" height="69" className="h-14 w-auto" />
+              </a>
+              <a
+                href="mailto:contact@aarogyadamu.com"
+                onClick={() => trackEvent('outbound_link_click', { link_text: 'email', destination: 'mailto:contact@aarogyadamu.com', source: 'footer' })}
+                className="inline-flex items-center gap-1.5 text-sm text-white/80 hover:text-white transition-colors"
+                aria-label="Email AarogyaDamu"
+              >
+                <IconMail className="w-4 h-4 text-mint" />
+                contact@aarogyadamu.com
+              </a>
+            </div>
+            <div className="mt-4">
+              <a
+                href="https://www.linkedin.com/company/aarogyadamu/"
+                target="_blank"
+                rel="noopener noreferrer"
+                onClick={() => trackEvent('outbound_link_click', { link_text: 'LinkedIn', destination: 'https://www.linkedin.com/company/aarogyadamu/', source: 'footer' })}
+                className="inline-flex h-11 w-11 items-center justify-center rounded-full border border-white/15 text-mint transition-colors hover:border-mint hover:bg-surface-dark-card/30 hover:text-white focus:outline-none focus-visible:ring-2 focus-visible:ring-mint focus-visible:ring-offset-2 focus-visible:ring-offset-surface-dark"
+                aria-label="AarogyaDamu on LinkedIn"
+              >
+                <IconLinkedIn className="h-5 w-5" aria-hidden="true" />
+              </a>
+            </div>
           </div>
 
           {/* Navigation */}
